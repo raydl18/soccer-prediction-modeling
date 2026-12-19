@@ -1,0 +1,7 @@
+,value
+home advantage,1.149253731258797
+"base (goals, avg team, neutral venue)",1.3202493486549414
+"expected home goals, two avg teams",1.5173014901336876
+train share H,0.41710526315789476
+train share D,0.25921052631578945
+train share A,0.3236842105263158
